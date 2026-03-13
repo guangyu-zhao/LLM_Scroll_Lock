@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LLM Scroll Lock</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="icon">🔒</span>
+      <h1>LLM Scroll Lock</h1>
+    </header>
+
+    <div class="status-row">
+      <span class="label">Extension</span>
+      <label class="switch">
+        <input type="checkbox" id="toggle-enabled" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <p class="hint" id="hint">
+      Send a message to lock scroll. Scroll with mouse wheel or touch to release automatically.
+    </p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
